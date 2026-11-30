@@ -1,0 +1,21 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework        # behind an HTTPS reverse proxy
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        name: sid
+        http-only: true
+        same-site: strict
+        secure: ${COOKIE_SECURE:false}       # set true in production (HTTPS)
+
+app:
+  origin: ${APP_ORIGIN:http://localhost:8080}
+
+keycloak:
+  url: ${KEYCLOAK_URL}                       # e.g. https://keycloak.example.com
+  realm: ${KEYCLOAK_REALM}
+  client-id: ${KEYCLOAK_CLIENT_ID}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET:}  # only for confidential clients
+  required-role: ${REQUIRED_ROLE:}           # optional realm role
