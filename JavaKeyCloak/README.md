@@ -30,3 +30,6 @@ and never sees tokens; it only gets an HttpOnly, SameSite=Strict session cookie.
 | Valid user without required role | 403 |
 | Too many attempts | 429 |
 | Keycloak down / misconfigured | 502 |
+
+## Unit Testing is pending
+All the unit testing are in prending stage yet to perform 
