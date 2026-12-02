@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section id="login-view" aria-labelledby="login-title">
+      <h1 id="login-title">Sign in</h1>
+      <p class="sub">Use your company account.</p>
+
+      <form id="login-form" method="post" action="/api/login" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username"
+               autocapitalize="none" spellcheck="false" required autofocus>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+        <p id="message" role="alert" aria-live="polite" hidden></p>
+
+        <button id="submit" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <section id="welcome-view" aria-labelledby="welcome-title" hidden>
+      <h1 id="welcome-title">You're signed in</h1>
+      <dl>
+        <dt>Name</dt><dd id="w-name"></dd>
+        <dt>Username</dt><dd id="w-username"></dd>
+        <dt>Email</dt><dd id="w-email"></dd>
+        <dt>Roles</dt><dd id="w-roles"></dd>
+      </dl>
+      <button id="logout" type="button" class="secondary">Sign out</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
