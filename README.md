@@ -1,3 +1,4 @@
+
 # Keycloak login screen (Java / Spring Boot)
 
 Browser form -> Spring Boot backend -> Keycloak token endpoint. The browser never talks to Keycloak
@@ -33,3 +34,6 @@ and never sees tokens; it only gets an HttpOnly, SameSite=Strict session cookie.
 
 ## Unit Testing is pending
 All the unit testing are in prending stage yet to perform 
+
+#This is an example of Key Cloak UI is plain javascript and MW is Spring boot Java 
+
